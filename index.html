@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Max (f1devbin): small tools for my own servers — open source</title>
+<meta name="description" content="Projects by Max (f1devbin): a self-hosted server dashboard, a crypto research lab, Telegram tools, a KDE Plasma widget, a Zigbee coordinator and a wireless GRBL bridge. All open source, all running on a home lab.">
+<link rel="canonical" href="https://f1devbin.github.io/">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Max (f1devbin): small tools for my own servers">
+<meta property="og:description" content="Open-source tools that run a home lab: server dashboard, crypto research, Telegram utilities, a Plasma widget, Zigbee and GRBL bridges.">
+<meta property="og:url" content="https://f1devbin.github.io/">
+<meta property="og:image" content="https://f1devbin.github.io/assets/svm-1280.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","url":"https://f1devbin.github.io/","inLanguage":"en",
+ "mainEntity":{"@type":"Person","name":"Max","alternateName":"f1devbin","url":"https://f1devbin.github.io/",
+  "sameAs":["https://github.com/f1devbin"],
+  "description":"Programmer and electronics engineer. Builds open-source tools for his home lab."},
+ "itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"SVM Monitor","url":"https://github.com/f1devbin/svm-monitor","description":"Self-hosted server dashboard: CPU, RAM, disks, network, ARP scan, speedtest and services.","operatingSystem":"Linux, ARM, x86","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}},
+ {"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"Crypto Research Labs","url":"https://github.com/f1devbin/Crypto-Research-Labs","description":"Pre-registered backtests of crypto trading strategies; negative results published.","operatingSystem":"Web browser","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}},
+ {"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"Telegram Bot Manager","url":"https://github.com/f1devbin/telegram-bot-manager","description":"Manage Telegram bot webhooks, commands and settings from the browser.","operatingSystem":"Web browser","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}},
+ {"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"My IP & Geo","url":"https://github.com/f1devbin/my-ip-geo-plasma6","description":"KDE Plasma 6 network widget: public IP, geolocation, port scanner, speed test.","operatingSystem":"Linux (KDE Plasma 6)","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}},
+ {"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"C6 Zigbee Stick","url":"https://github.com/f1devbin/c6-zigbee-stick","description":"Turn an ESP32-C6 into a Zigbee coordinator for Home Assistant.","operatingSystem":"ESP32-C6, Home Assistant","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}},
+ {"@type":"ListItem","position":6,"item":{"@type":"SoftwareApplication","name":"GRBL Wi-Fi Bridge","url":"https://github.com/f1devbin/grbl-wifi-bridge","description":"Run a GRBL laser or CNC over Wi-Fi from an ESP32-S3.","operatingSystem":"ESP32-S3, GRBL","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./">f1devbin</a>
+    <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#runs">Where it runs</a>
+      <a href="#how">How I work</a>
+      <a href="#stack">Stack</a>
+      <a class="gh" href="https://github.com/f1devbin">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="hi">
+    <div class="hero-text">
+      <p class="eyebrow">Home lab · open source</p>
+      <h1 id="hi">Small tools<br>for my own servers.</h1>
+      <p class="lead">I’m Max (f1devbin) — a programmer and electronics engineer. I build the tools my home lab needs, then tidy them up, document them and publish them.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">Explore projects</a>
+        <a class="btn" href="https://github.com/f1devbin">GitHub</a>
+      </div>
+      <ul class="facts">
+        <li><b>6</b> projects</li>
+        <li><b>7</b> languages</li>
+        <li><b>MIT</b> license</li>
+        <li><b>2022</b> home lab</li>
+      </ul>
+    </div>
+    <div class="hero-obj" aria-hidden="true">
+      <div class="scene">
+        <div class="glow"></div>
+        <div class="stack">
+          <div class="board b3"><span>M3</span></div>
+          <div class="board b2"><span>NUC</span></div>
+          <div class="board b1"><span>BPi</span></div>
+        </div>
+        <span class="chip ch1"><i></i>SVM Monitor</span>
+        <span class="chip ch2"><i></i>Home Assistant</span>
+        <span class="chip ch3"><i></i>mesh</span>
+        <span class="chip ch4"><i></i>bots</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="wrap" aria-labelledby="projects-h">
+    <h2 id="projects-h">Projects</h2>
+    <div class="bento">
+      <article class="card big" id="crl">
+        <div class="txt">
+          <h3>Crypto Research Labs</h3>
+          <p class="what">An open lab where I test crypto trading ideas and publish every result, failures included.</p>
+          <p>It started with my own trading bot: replayed on real prices, its 7,649 signals called the direction worse than a coin toss. Instead of tuning it until the backtest looked good, I built a lab where that trick doesn’t work.</p>
+          <p class="proof">Pre-registered ideas, automatic re-tests, a live dashboard and a beginners’ course in 7 languages.</p>
+          <div class="chips"><span>Python</span><span>GitHub Actions</span><span>LLM</span></div>
+        </div>
+        <a class="shot" href="https://github.com/f1devbin/Crypto-Research-Labs"><img src="assets/shots/crl-1280.webp" width="1280" height="600" alt="Crypto Research Labs dashboard" loading="lazy" decoding="async"></a>
+      </article>
+
+      <article class="card" id="svm">
+        <div class="txt">
+          <h3>SVM Monitor</h3>
+          <p class="what">A self-hosted dashboard for Linux and ARM servers.</p>
+          <p>CPU, RAM, disks, network, ARP scan, hourly speedtest, traffic and service status — one PHP page, no build step.</p>
+          <p class="proof">Runs on x86_64, armhf and arm64; the web user can run exactly one root command.</p>
+          <div class="chips"><span>PHP</span><span>nginx</span><span>MariaDB</span></div>
+        </div>
+        <a class="shot" href="https://github.com/f1devbin/svm-monitor"><img src="assets/shots/svm-1280.webp" width="1280" height="672" alt="SVM Monitor dashboard with system resources, network traffic and connections" loading="lazy" decoding="async"></a>
+      </article>
+
+      <article class="card" id="tbm">
+        <div class="txt">
+          <h3>Telegram Bot Manager</h3>
+          <p class="what">Manage a Telegram bot right in the browser.</p>
+          <p>Set, check and delete webhooks, edit commands, name, description, avatar, menu button and admin rights.</p>
+          <p class="proof">No code, no install, no backend.</p>
+          <div class="chips"><span>JavaScript</span><span>Bot API</span></div>
+        </div>
+        <a class="shot" href="https://github.com/f1devbin/telegram-bot-manager"><img src="assets/shots/tbm-1280.webp" width="1280" height="640" alt="Telegram Bot Manager web interface" loading="lazy" decoding="async"></a>
+      </article>
+
+      <article class="card" id="myip">
+        <div class="txt">
+          <h3>My IP &amp; Geo</h3>
+          <p class="what">A compact KDE Plasma 6 network widget.</p>
+          <p>Public IP and location, interfaces, a network scanner with TCP port scan, diagnostics, a speed test, per-app traffic and a device monitor.</p>
+          <p class="proof">No root, no extra packages.</p>
+          <div class="chips"><span>QML</span><span>Plasma 6</span></div>
+        </div>
+        <a class="shot" href="https://github.com/f1devbin/my-ip-geo-plasma6"><img src="assets/shots/myip.webp" width="416" height="607" alt="My IP & Geo Plasma widget" loading="lazy" decoding="async"></a>
+      </article>
+
+      <article class="card" id="c6">
+        <div class="txt">
+          <h3>C6 Zigbee Stick</h3>
+          <p class="what">Turns an ESP32-C6 into a Zigbee coordinator for Home Assistant.</p>
+          <p>Flash it from the browser, plug it in, press “Add” — the integration installs and sets up Zigbee2MQTT on its own.</p>
+          <p class="proof">Espressif firmware, nothing to install on your computer.</p>
+          <div class="chips"><span>ESP32-C6</span><span>Zigbee</span><span>HACS</span></div>
+        </div>
+        <a class="shot" href="https://github.com/f1devbin/c6-zigbee-stick"><img src="assets/shots/c6-1280.webp" width="1280" height="600" alt="C6 Zigbee Stick firmware page" loading="lazy" decoding="async"></a>
+      </article>
+
+      <article class="card" id="grbl">
+        <div class="txt">
+          <h3>GRBL Wi-Fi Bridge</h3>
+          <p class="what">Runs a GRBL laser engraver or CNC over Wi-Fi.</p>
+          <p>An ESP32-S3 plugs into the machine’s USB and passes GRBL to a TCP port unchanged, so LightBurn and UGS work as before.</p>
+          <p class="proof">If the link drops mid-job it stops the machine and kills the laser.</p>
+          <div class="chips"><span>ESP32-S3</span><span>GRBL</span><span>USB host</span></div>
+        </div>
+        <a class="shot" href="https://github.com/f1devbin/grbl-wifi-bridge"><img src="assets/shots/grbl-1280.webp" width="1280" height="640" alt="GRBL Wi-Fi Bridge web panel" loading="lazy" decoding="async"></a>
+      </article>
+    </div>
+  </section>
+
+  <section id="runs" class="wrap" aria-labelledby="runs-h">
+    <h2 id="runs-h">Where it runs</h2>
+    <ul class="nodes">
+      <li><b>Banana Pi</b><span class="mono">skynet</span><span>bots · webhooks · SVM Monitor</span></li>
+      <li><b>Intel NUC</b><span class="mono">skynuc</span><span>Home Assistant · mesh · sites</span></li>
+      <li><b>Banana Pi M3</b><span class="mono">skynet-m3</span><span>bots · SVM Monitor</span></li>
+      <li><b>Laptops</b><span class="mono">asus · work</span><span>dev · SVM Monitor · Plasma</span></li>
+    </ul>
+  </section>
+
+  <section id="how" class="wrap" aria-labelledby="how-h">
+    <h2 id="how-h">How I work</h2>
+    <ul class="principles">
+      <li><b>Real data over mocks.</b> Small tools over big frameworks.</li>
+      <li><b>Prove it or drop it.</b> Tests are fixed in advance and negative results are published.</li>
+      <li><b>Living documentation.</b> Every README is kept up to date.</li>
+    </ul>
+  </section>
+
+  <section id="stack" class="wrap" aria-labelledby="stack-h">
+    <h2 id="stack-h">Stack</h2>
+    <ul class="chips">
+      <li>PHP</li><li>Python</li><li>JavaScript</li><li>Kotlin</li><li>C / ESP-IDF</li><li>SQL</li>
+      <li>nginx</li><li>systemd</li><li>MariaDB</li><li>GitHub Actions</li><li>KDE Plasma</li>
+      <li>Home Assistant</li><li>ESP32</li><li>Meshtastic</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Max (f1devbin) · <a href="https://github.com/f1devbin">github.com/f1devbin</a></p>
+    <p class="mono">MIT licensed · built on GitHub Pages · no tracking, no scripts</p>
+  </div>
+</footer>
+</body>
+</html>
